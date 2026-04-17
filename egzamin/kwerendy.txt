@@ -1,0 +1,5 @@
+1.SELECT `marka`,`rocznik` FROM `samochody` WHERE kolor = "niebieski";
+2.SELECT count(*) FROM `samochody` WHERE (marka = "Toyota" or marka = "Opel") and stan = "bardzo dobry";
+3.UPDATE `samochody` SET `stan`='dobry' WHERE rocznik<2004;
+4.create user 'jan'@'localhost' identified by 'janKowalski1@';
+5.grant SELECT, INSERT, update on samochody to 'jan'@'localhost';
